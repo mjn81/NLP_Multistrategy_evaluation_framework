@@ -1,0 +1,43 @@
+# Main Configuration File
+
+# --- Paths ---
+data:
+  xsum_faith_path: "data/x_sum" 
+  # URL for downloading SummEval if it's not present locally
+  summeval_url: "https://tudatalib.ulb.tu-darmstadt.de/bitstreams/e82711b0-549e-4d39-9594-ef04876fcf19/download"
+  summeval_zip_path: "data/summeval.zip"
+  summeval_extract_path: "data/summeval_extracted"
+  results_path: "results"
+  error_reports_path: "results/error_reports"
+
+# --- Models ---
+models:
+  # Approach A
+  qa_model: "google/flan-t5-large"
+
+  # Approach B NER model includes POS tagging as well
+  ner_model: "en_core_web_lg"
+  svo_embedding_model: "all-MiniLM-L6-v2"
+
+  # Approach C
+  nli_model: "cross-encoder/nli-deberta-v3-base"
+  topic_drift_model: "all-MiniLM-L6-v2"
+
+# --- Evaluation Parameters ---
+evaluation:
+  sumfaith_sample_size: 900
+  cnndm_sample_size: 150 
+  summeval_sample_size: 200
+  svo_similarity_threshold: 0.8
+  batch_size: 32
+
+# --- Meta-Ensemble ---
+meta_ensemble:
+  calibration_method: "temperature" # Using the more advanced method
+  grid_search_params:
+    weights:
+      - [0.4, 0.3, 0.3]
+      - [0.5, 0.25, 0.25]
+      - [0.3, 0.4, 0.3]
+      - [0.3, 0.3, 0.4]
+      - [0.33, 0.33, 0.34]

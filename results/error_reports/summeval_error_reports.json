@@ -1,0 +1,3315 @@
+[
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(kardashian, stop, attack)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, refuse, word)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, launch, word)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kardashian, stop, obama)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kardashian, stop, genocide)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "lord tebbit"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(he, like, official)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, like, armenia)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, like, massacre)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, like, turks)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "rodney todd sr.",
+            "daily",
+            "between ages six and 16",
+            "princess anne police"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "just $ 29"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "fritz the"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "62 miles",
+            "the shepard system"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(spaceship, design, earth)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(spaceship, fly, altitudes)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(spaceship, design, altitudes)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(firm, begin, tests)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(spaceship, fly, people)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(firm, expect, tests)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(spaceship, fly, earth)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(spaceship, design, people)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "diana"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(walden, send, oregon)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(walden, bully, oregon)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(walden, send, experience)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(walden, bully, experience)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "october 12, 2012"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(attorney, posten, police)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, posten, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(attorney, posten, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, posten, job)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(attorney, posten, job)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, posten, police)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(attorney, posten, detective)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, describe, job)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, describe, face)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, posten, interview)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hubers, posten, police)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, posten, detective)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, posten, defense)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(attorney, posten, interview)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hubers, posten, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, posten, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(attorney, posten, defense)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hubers, posten, job)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, describe, job)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, posten, job)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, posten, police)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hubers, posten, detective)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, describe, face)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hubers, posten, interview)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, posten, interview)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hubers, posten, defense)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, posten, detective)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, posten, defense)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(catherall, date, who)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, date, who)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(catherall, date, jeffreys)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(catherall, date, plenty)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, date, jeffreys)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(catherall, date, death)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, date, death)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, date, plenty)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(catherall, date, fish)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, date, fish)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "three to eight"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "shannon aston"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(zone, demilitarize, north)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(zone, demilitarize, south)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "pip eden"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(hazard, spur, kane)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, score, prize)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hazard, score, prize)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hazard, score, kane)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, spur, prize)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, score, kane)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hazard, become, prize)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, land, goals)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, spur, kane)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hazard, become, kane)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, become, prize)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hazard, spur, season)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hazard, spur, goals)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, become, kane)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, spur, season)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, spur, goals)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(player, land, kane)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hazard, spur, prize)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "equiworld maiden",
+            "the dubai duty free stakes"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "tory party",
+            "lord tebbit"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "britain"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "superman",
+            "bobby burns"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "# 1.5 million"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "england patriots star"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "more than 27%"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "$ 45.2 billion",
+            "warner"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "liverpool star"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "australian"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "clancy"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(united, have, search)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(united, have, replacement)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(gaal, gundogan, successor)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(carrick, impress, carrick)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(gaal, gundogan, carrick)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(moon, say, eggs)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, say, all)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(moon, say, kids)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(footage, raise, hunt)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(moon, say, all)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, say, eggs)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, say, kids)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "just $ 29",
+            "paltrow"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "more than $ 842,000"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "kincora children's"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "buckingham palace guard"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "the dutch royal couple"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "u.s surgeon"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "tmeanyes movement'",
+            "braithwaite tunnel",
+            "new london",
+            "thisdoesn"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(woman, associate, suggestion)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(images, base, perou)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(initiative, associate, suggestion)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(images, see, perou)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(initiative, ask, attack)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(woman, associate, attack)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(initiative, associate, attack)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(images, abolish, tunnel)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(myth, stamp, blaming)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(myth, shoot, movement)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(images, abolish, perou)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(myth, blame, blaming)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(myth, aim, blaming)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(images, want, tunnel)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(london, capture, crisis)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(woman, ask, suggestion)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(images, want, perou)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(images, base, tunnel)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(images, see, tunnel)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(campaign, shoot, movement)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(woman, ask, attack)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(women, blame, blaming)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(initiative, ask, suggestion)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "times2"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "nile"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(boy, capture, lake)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(boy, capture, thailand)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(boy, have, rod)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "holly nicole"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "u.s."
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(stack, hit, officer)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(officers, show, suspects)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(experience, hit, officer)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(footage, show, basis)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(officers, go, basis)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(video, go, basis)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(officers, show, media)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(video, show, media)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(footage, show, color)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(footage, go, basis)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(officers, go, color)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(experience, recount, headlines)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(video, go, color)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(experience, recount, police)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(footage, go, color)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(footage, show, suspects)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(experience, recount, week)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(officers, go, suspects)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(video, go, suspects)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(video, show, basis)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(footage, go, suspects)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(footage, show, media)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(video, show, color)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(officers, show, basis)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(video, show, suspects)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(experience, recount, suspects)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(officers, show, color)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(kukucova, lubomir, thousands)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kukucova, lubomir, village)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(parents, lubomir, thousands)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kukuca, lubomir, village)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(parents, lubomir, village)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, lubomir, home)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, lubomir, fees)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kukucova, lubomir, home)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kukuca, lubomir, home)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kukucova, lubomir, fees)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kukuca, lubomir, fees)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kukuca, lubomir, thousands)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(parents, lubomir, home)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, lubomir, thousands)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(parents, lubomir, fees)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, lubomir, village)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "2013 francis"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "frida ghitis:",
+            "the lgbt community"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(he, say, community)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, say, discrimination)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, say, discrimination)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, say, community)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, need, discrimination)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, need, community)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(liberty, say, community)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(girl, escape, january)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(girl, escape, pile)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(girl, escape, parish)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(girl, escape, cole)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(girl, escape, leaves)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(police, escape, january)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(police, escape, pile)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(police, escape, parish)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(police, escape, cole)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(police, escape, leaves)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(girl, escape, back)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(police, escape, back)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "one"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "manchester united news"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(bale, euroderby, showdown)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, bale, madrid)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(gareth, bale, madrid)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "charleston county"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "$ 45.2 billion",
+            "warner"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "carney"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(she, say, crown)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, say, plan)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, retain, plan)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(buy, succumb, money)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, buy, adults)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, think, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, succumb, money)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, succumb, adults)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, think, things)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, think, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, think, things)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, peer, money)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, shop, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, go, things)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, peer, money)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, peer, adults)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, shop, things)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, spend, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, go, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, succumb, adults)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, succumb, adults)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, shop, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, go, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, go, things)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, buy, adults)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, peer, adults)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, spend, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, succumb, money)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, peer, adults)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, think, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, think, things)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, peer, money)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, go, pressure)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, go, things)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(we, shop, things)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(buy, buy, adults)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "premier league rules state",
+            "at least 10%"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(regulations, provide, %)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(clubs, give, stadium)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "up to",
+            "up to 2kg and one metre"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "first",
+            "north wales"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "fritz the"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(retriever, appear, co)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(retriever, appear, ordination)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(retriever, lack, -)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(retriever, lack, co)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(retriever, lack, ordination)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(retriever, appear, -)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "manchester united chiefs"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "netapp-endura",
+            "18"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "clancy"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "labour day fall"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "kensington",
+            "100 years'"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "77"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "james"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(fort, look, coast)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, look, wight)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, isolate, coast)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, look, isle)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, isolate, isle)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, isolate, wight)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, isolate, villain)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, isolate, hotel)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, isolate, solent)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, look, entrance)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, isolate, entrance)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, look, fortress)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fort, isolate, fortress)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "larry"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(daughter, rib, politics)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(republican, rib, politics)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(it, say, town)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, do, walkerton)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, do, town)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, say, walkerton)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, do, walkerton)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, do, you)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, say, you)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, do, you)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, cost, town)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, do, town)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, cost, walkerton)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "hama massacre"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "irish"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "between 1964 and 1966 and 2002"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "youtube channel"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "redmond offices"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "pip eden",
+            "spurs boss"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(boss, say, prize)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(signs, appear, author)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(signs, forgive, author)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(signs, write, identity)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(series, spark, signs)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(messages, spark, me)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(signs, write, speculation)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(signs, appear, speculation)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(signs, appear, identity)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(signs, forgive, identity)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(signs, forgive, speculation)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(series, spark, me)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(messages, spark, pen)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(signs, write, author)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(messages, spark, signs)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(series, spark, pen)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "$ 40 million",
+            "new england patriots star"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(who, accuse, man)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hernandez, have, murder)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(sultan, have, lloyd)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hernandez, have, jury)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(sultan, tell, murder)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hernandez, have, home)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(sultan, tell, jury)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(sultan, have, murder)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hernandez, have, lloyd)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(hernandez, have, contract)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(sultan, have, jury)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(sultan, have, home)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(sultan, tell, lloyd)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "marques",
+            "three to eight"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(bredo, do, william)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(she, harry, jobs)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "charlie hebdo magazine"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(lawyers, shoot, magazine)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kouachi, claim, people)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kouachi, claim, offices)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(kouachi, claim, magazine)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(research, abuse, sweden)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(research, abuse, dna)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "dunkin roll chicken sandwich"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(pacquiao, convince, mayweather)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, convince, mayweather)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "superman"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(controllers, direct, move)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(controllers, direct, weapon)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(controllers, direct, target)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(controllers, direct, gbad)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "$ 1.5 million"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(which, have, day)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(branson, adorn, time)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, adorn, house)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(branson, go, studio)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, adorn, studio)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(which, convert, businesses)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, go, studio)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(branson, go, house)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(which, convert, trains)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(which, have, businesses)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(branson, go, time)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(which, convert, day)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, adorn, time)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(branson, go, property)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, adorn, property)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, go, house)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(which, have, trains)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, go, time)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(branson, adorn, house)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(he, go, property)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(branson, adorn, studio)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(branson, adorn, property)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "37.8 f"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "redmond offices"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "netapp-endura"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(she, identify, uk)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "bennett"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(they, call, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(jepps, want, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, correct, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, defend, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, defend, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(jepps, associate, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(jepps, meet, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, defend, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, defend, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, use, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, call, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, use, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, call, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, use, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, defend, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, use, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, defend, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, defend, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, write, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, call, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, stress, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, defend, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, use, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, call, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, use, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, use, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, call, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, defend, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, defend, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, defend, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, want, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, call, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(jepps, stress, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, use, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, defend, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, call, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, call, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, defend, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, call, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, call, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, use, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, call, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, meet, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(party, use, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, use, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, call, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, defend, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, defend, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, use, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, call, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(jepps, correct, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, call, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, defend, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, use, him)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, call, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(couple, use, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, defend, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, use, rants)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, defend, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, call, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, use, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, contact, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, call, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, use, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, use, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, defend, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, defend, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, call, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(they, use, something)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(fantasies, associate, blog)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, call, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(bennett, use, her)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(jepps, contact, blog)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "wales",
+            "new ecb"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "the manchester united chiefs"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(book, write, gatekeeper)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "denmark international"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "october 2012",
+            "hubers shot poston"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(gaal, gundogan, successor)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(gaal, gundogan, carrick)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "last year"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(offrink, marry, college)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(shelby, diagnose, cancer)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "the lgbt community"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(it, codify, laws)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(people, codify, lives)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(people, add, lives)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, add, ways)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(people, codify, laws)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(society, codify, ways)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(society, add, ways)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, add, obligations)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(society, add, lives)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(that, codify, lives)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, add, laws)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(people, add, ways)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(society, codify, laws)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(society, add, laws)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(people, codify, obligations)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(people, add, obligations)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(people, add, laws)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(that, codify, ways)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(that, add, lives)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(society, codify, obligations)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(that, codify, obligations)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(society, add, obligations)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(that, codify, laws)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, codify, lives)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(that, add, ways)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(that, add, obligations)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, codify, ways)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(that, add, laws)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, add, lives)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(society, codify, lives)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(people, codify, ways)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(it, codify, obligations)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "the denmark international"
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(bendtner, score, appearances)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "gerhard"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "hama massacre"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "lucasfilm ltd studio"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "devon.",
+            "61.2 f",
+            "73f",
+            "16.2"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "shelby's"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(she, harry, william)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "yom hazikaron - or"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "500 milligrams"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+            {
+                "triple":"(cent, make, people)",
+                "status":"Unsupported"
+            },
+            {
+                "triple":"(cent, dig, people)",
+                "status":"Unsupported"
+            }
+        ]
+    },
+    {
+        "entity_hallucinations":[
+            "only 2 per cent"
+        ],
+        "unsupported_triples":[
+
+        ]
+    },
+    {
+        "entity_hallucinations":[
+
+        ],
+        "unsupported_triples":[
+
+        ]
+    }
+]
